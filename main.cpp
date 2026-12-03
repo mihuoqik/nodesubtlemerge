@@ -36,20 +36,33 @@ void xor_checksum() {
     (void)checksum;
 }
 
+void alternate_sum() {
+    int acc = 0;
+    for (int i = 1; i <= 12; ++i) {
+        if (i % 2 == 0) acc += i; else acc -= i;
+    }
+    (void)acc;
+}
+
+void binomial_small() {
+    int n = 6, k = 2;
+    int result = 1;
+    for (int i = 1; i <= k; ++i) result = result * (n - k + i) / i;
+    (void)result;
+}
+
 extern "C" int amber_maple();
-extern "C" void verdant_marble();
-extern "C" void silver_prism();
-extern "C" void serene_canyon();
-extern "C" void bright_bridge();
+extern "C" void subtle_vale();
+extern "C" void misty_quartz();
 
 int main() {
     shift_left();
     fibonacci_sum();
     count_vowels();
     xor_checksum();
-    verdant_marble();
-    silver_prism();
-    serene_canyon();
-    bright_bridge();
+    alternate_sum();
+    binomial_small();
+    subtle_vale();
+    misty_quartz();
     return amber_maple();
 }
