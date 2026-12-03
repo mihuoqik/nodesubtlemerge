@@ -51,9 +51,34 @@ void binomial_small() {
     (void)result;
 }
 
+void center_digit() {
+    int n = 98765;
+    int digits = 0;
+    int temp = n;
+    while (temp > 0) { digits += 1; temp /= 10; }
+    for (int i = 1; i < digits / 2; ++i) n /= 10;
+    int center = n % 10;
+    (void)center;
+}
+
+void sort_small() {
+    int values[4] = {9, 3, 7, 1};
+    for (int i = 0; i < 4; ++i) {
+        for (int j = i + 1; j < 4; ++j) {
+            if (values[j] < values[i]) {
+                int t = values[i];
+                values[i] = values[j];
+                values[j] = t;
+            }
+        }
+    }
+    (void)values[0];
+}
+
 extern "C" int amber_maple();
-extern "C" void subtle_vale();
-extern "C" void misty_quartz();
+extern "C" void hidden_thorn();
+extern "C" void bright_bridge();
+extern "C" void gentle_fjord();
 
 int main() {
     shift_left();
@@ -62,7 +87,10 @@ int main() {
     xor_checksum();
     alternate_sum();
     binomial_small();
-    subtle_vale();
-    misty_quartz();
+    center_digit();
+    sort_small();
+    hidden_thorn();
+    bright_bridge();
+    gentle_fjord();
     return amber_maple();
 }
